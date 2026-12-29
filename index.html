@@ -77,9 +77,6 @@
       --accent-text: #C4C0F8;
       --accent-glow: #8B86E0;
 
-      /* Status */
-      --status-dot: #8A8780;
-
       --border-hover: #3A3A37;
 
       --maxw: 920px;
@@ -140,18 +137,9 @@
     @media (max-width: 640px) {
       .nav__inner { padding: 16px 22px; }
     }
-    .status {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
+    .nav__name {
       font-size: 14px;
       color: var(--text-dim);
-    }
-    .status__dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--status-dot);
     }
     .nav__links {
       display: flex;
@@ -713,10 +701,7 @@
 
   <header class="nav">
     <div class="nav__inner">
-      <span class="status">
-        <span class="status__dot" aria-hidden="true"></span>
-        Not actively looking for work
-      </span>
+      <span class="nav__name">Henri Haukkovaara</span>
       <nav class="nav__links" aria-label="Sections">
         <a href="#about">About</a>
         <a href="#work">Work</a>
@@ -752,9 +737,6 @@
             <li class="hero__highlight">Executive Director of an organization with a budget of around EUR 1M, through a financial turnaround</li>
           </ul>
           <p class="hero__contact" style="margin-top:26px;">
-            Not actively looking for new roles.
-          </p>
-          <p class="hero__contact">
             <a href="mailto:henri.haukkovaara@gmail.com">henri.haukkovaara@gmail.com</a>
             &nbsp;·&nbsp;
             <a href="https://linkedin.com/in/henri-haukkovaara" target="_blank" rel="noopener noreferrer">LinkedIn</a>
